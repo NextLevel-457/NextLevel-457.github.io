@@ -80,7 +80,7 @@ function loadChapter(chapter) {
     }
     // Create chapter request
     var xmlhttp = new XMLHttpRequest();
-    xmlhttp.open("GET", "fics/miku_chapters/" + chapter.toString() + ".html", true);
+    xmlhttp.open("GET", "stories/miku_chapters/" + chapter.toString() + ".html", true);
     // When the request loads, delete the old element and create the new one
     xmlhttp.onload = function(_event) {
         // Delete old element
