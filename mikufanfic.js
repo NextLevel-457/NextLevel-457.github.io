@@ -46,7 +46,7 @@ function loadConfig() {
     xmlhttp.open("GET", "config.json", true);
     // When the request loads, update variables
     xmlhttp.onload = function(_event) {
-        chapters = JSON.parse(xmlhttp.responseText).chapters
+        chapters = JSON.parse(xmlhttp.responseText).mikuchapters
     }
     // If it fails, don't change anything, but send an error in the console.
     // TODO: Create a visible error popup
