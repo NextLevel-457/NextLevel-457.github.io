@@ -30,16 +30,18 @@ button {
 .story_widget {
   padding: 8px;
   padding-top: 0px;
-  outline: auto;
+  outline-width: 3px;
   outline-color: whitesmoke;
+  outline-style: solid;
 }
 .story_btn {
   float: right;
-  outline: auto;
   width: 64px;
   height: 32px;
   text-align: center;
   background-color: rgb(18,20,22);
   color: white;
+  outline-width: 3px;
   outline-color: whitesmoke;
+  outline-style: solid;
 }
