@@ -1,0 +1,21 @@
+{
+    "mikuverse": {
+        "chapters": 15,
+        "display_name": "Into the Mikuverse",
+        "description": "Ralsei Deltarune and Hatsune Miku fall in love and go on a dimension-hopping multiversal adventure to save the Mikuverse(don't ask, just read)"
+    },
+    "inquiry": {
+        "chapters": 1,
+        "one_shot": true,
+        "display_name": "Inquiry",
+        "preamble": "<h1>Inquiry</h1>",
+        "description": "A despondent Grace has an encounter with an eldritch horror.<br>(Apricity characters)"
+    },
+    "apricity": {
+        "chapters": 1,
+        "chapter_names": ["Secure"],
+        "display_name": "Apricity",
+        "preamble": "<h3>Apricity</h3><i>Noun</i>A rare word, meaning the warmth of sunlight in winter.",
+        "description": "Grace, Rowen, and Nico, each with pasts they'd rather forget, persist in the lowest point of their lives with no one but each other for support.<br>(Original characters)"
+    }
+}
