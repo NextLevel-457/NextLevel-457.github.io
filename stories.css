@@ -31,6 +31,7 @@ button {
   padding: 8px;
   padding-top: 0px;
   outline: auto;
+  outline-color: whitesmoke;
 }
 .story_btn {
   float: right;
@@ -40,4 +41,5 @@ button {
   text-align: center;
   background-color: rgb(18,20,22);
   color: white;
+  outline-color: whitesmoke;
 }
